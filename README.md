@@ -1,6 +1,6 @@
 # Open Robotics & Physical AI Index
 
-**27 December 2026** · 18,405 company domains · 110 markets · 12 categories
+**27 December 2026** · 18,406 company domains · 110 markets · 12 categories
 
 [Download the 100-company CSV](./global-robotics-landscape-2026-12.csv) · [Browse the directory](https://robosignal.ai/robotics-companies) · [Full rankings and methodology](https://robosignal.ai/llms-full.txt)
 
@@ -18,7 +18,7 @@ Each domain counts once, under its primary category. These figures describe Robo
 | 2 | Core Components, Actuators & Sensors | 4,150 |
 | 3 | Robotics Engineering & Integration | 2,074 |
 | 4 | Industrial & Collaborative Robots | 933 |
-| 5 | Field, Special, Agricultural & Aerial Robots | 685 |
+| 5 | Field, Special, Agricultural & Aerial Robots | 686 |
 | 6 | Warehouse, AMR & Intralogistics | 593 |
 | 7 | Robot Learning, Simulation & Autonomy Software | 257 |
 | 8 | Humanoids & Mobile Manipulators | 254 |
@@ -34,7 +34,7 @@ Each domain counts once, under its primary category. These figures describe Robo
 | Rank | Market | Domains |
 | ---: | --- | ---: |
 | 1 | United States (US) | 5,512 |
-| 2 | China (CN) | 2,260 |
+| 2 | China (CN) | 2,261 |
 | 3 | Germany (DE) | 1,026 |
 | 4 | Italy (IT) | 961 |
 | 5 | Brazil (BR) | 747 |
@@ -67,7 +67,7 @@ The [US density report](https://robosignal.ai/us-robotics-report) assigns 5,052 
 
 ## Specialist directories
 
-The [startup directory](https://robosignal.ai/robotics-startups) lists 914 companies, including 538 founded since 2020 and 432 in the US. These groups overlap.
+The [startup directory](https://robosignal.ai/robotics-startups) lists 915 companies, including 538 founded since 2020 and 432 in the US. These groups overlap.
 
 The [humanoid directory](https://robosignal.ai/humanoid-robot-companies) profiles 123 companies working on humanoids, mobile manipulators, dexterous hands and embodied AI. Its selection criteria differ from the broader category of 254 domains.
 
@@ -80,7 +80,7 @@ The [humanoid directory](https://robosignal.ai/humanoid-robot-companies) profile
 
 ## Contact data
 
-The separate RoboSignal database includes 128,770 work emails, with 12,908 tagged as decision makers. Email status varies and delivery is not guaranteed. [Free sample](https://robosignal.ai/#sample) · [Pricing](https://robosignal.ai/#pricing)
+The separate RoboSignal database includes 128,772 work emails, with 12,908 tagged as decision makers. Email status varies and delivery is not guaranteed. [Free sample](https://robosignal.ai/#sample) · [Pricing](https://robosignal.ai/#pricing)
 
 ## Citation and reuse
 
