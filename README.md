@@ -1,6 +1,6 @@
 # Open Robotics & Physical AI Index
 
-**30 December 2026** · 18,639 company domains · 110 markets · 12 categories
+**30 December 2026** · 18,644 company domains · 110 markets · 12 categories
 
 [Download the 100-company CSV](./global-robotics-landscape-2026-12.csv) · [Browse the directory](https://robosignal.ai/robotics-companies) · [Full rankings and methodology](https://robosignal.ai/llms-full.txt)
 
@@ -15,16 +15,16 @@ Each domain counts once, under its primary category. These figures describe Robo
 | Rank | Category | Domains |
 | ---: | --- | ---: |
 | 1 | Industrial Automation, Controls & Tooling | 8,892 |
-| 2 | Core Components, Actuators & Sensors | 4,160 |
+| 2 | Core Components, Actuators & Sensors | 4,161 |
 | 3 | Robotics Engineering & Integration | 2,080 |
-| 4 | Industrial & Collaborative Robots | 992 |
-| 5 | Field, Special, Agricultural & Aerial Robots | 744 |
+| 4 | Industrial & Collaborative Robots | 993 |
+| 5 | Field, Special, Agricultural & Aerial Robots | 745 |
 | 6 | Warehouse, AMR & Intralogistics | 604 |
 | 7 | Robot Learning, Simulation & Autonomy Software | 279 |
 | 8 | Humanoids & Mobile Manipulators | 269 |
 | 9 | Service, Consumer & Home Robots | 229 |
 | 10 | Medical, Surgical & Rehab Robots | 198 |
-| 11 | Autonomous Vehicles & Mobility | 132 |
+| 11 | Autonomous Vehicles & Mobility | 134 |
 | 12 | Robotics Research Lab | 60 |
 
 ## Top 12 markets
@@ -33,8 +33,8 @@ Each domain counts once, under its primary category. These figures describe Robo
 
 | Rank | Market | Domains |
 | ---: | --- | ---: |
-| 1 | United States (US) | 5,622 |
-| 2 | China (CN) | 2,301 |
+| 1 | United States (US) | 5,624 |
+| 2 | China (CN) | 2,304 |
 | 3 | Germany (DE) | 1,030 |
 | 4 | Italy (IT) | 961 |
 | 5 | Brazil (BR) | 748 |
@@ -50,11 +50,11 @@ Each domain counts once, under its primary category. These figures describe Robo
 
 ## Top 10 US states
 
-The [US density report](https://robosignal.ai/us-robotics-report) assigns 5,099 of 5,622 US domains to a state or D.C. Shares use only those mapped domains. The last column counts contacts tagged as decision makers.
+The [US density report](https://robosignal.ai/us-robotics-report) assigns 5,100 of 5,624 US domains to a state or D.C. Shares use only those mapped domains. The last column counts contacts tagged as decision makers.
 
 | Rank | State | Domains | Share | Decision makers |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | California | 929 | 18.2% | 1,239 |
+| 1 | California | 930 | 18.2% | 1,241 |
 | 2 | Texas | 374 | 7.3% | 474 |
 | 3 | Michigan | 359 | 7.0% | 435 |
 | 4 | Ohio | 331 | 6.5% | 503 |
@@ -67,7 +67,7 @@ The [US density report](https://robosignal.ai/us-robotics-report) assigns 5,099 
 
 ## Specialist directories
 
-The [startup directory](https://robosignal.ai/robotics-startups) lists 946 companies, including 560 founded since 2020 and 442 in the US. These groups overlap.
+The [startup directory](https://robosignal.ai/robotics-startups) lists 949 companies, including 560 founded since 2020 and 443 in the US. These groups overlap.
 
 The [humanoid directory](https://robosignal.ai/humanoid-robot-companies) profiles 128 companies working on humanoids, mobile manipulators, dexterous hands and embodied AI. Its selection criteria differ from the broader category of 269 domains.
 
@@ -80,7 +80,7 @@ The [humanoid directory](https://robosignal.ai/humanoid-robot-companies) profile
 
 ## Contact data
 
-The separate RoboSignal database includes 129,755 work emails, with 13,093 tagged as decision makers. Email status varies and delivery is not guaranteed. [Free sample](https://robosignal.ai/#sample) · [Pricing](https://robosignal.ai/#pricing)
+The separate RoboSignal database includes 129,815 work emails, with 13,096 tagged as decision makers. Email status varies and delivery is not guaranteed. [Free sample](https://robosignal.ai/#sample) · [Pricing](https://robosignal.ai/#pricing)
 
 ## Citation and reuse
 
