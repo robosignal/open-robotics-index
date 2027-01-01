@@ -1,12 +1,12 @@
 # Open Robotics & Physical AI Index
 
-**31 December 2026** · 18,648 company domains · 110 markets · 12 categories
+**1 January 2027** · 18,684 company domains · 110 markets · 12 categories
 
-[Download the 100-company CSV](./global-robotics-landscape-2026-12.csv) · [Browse the directory](https://robosignal.ai/robotics-companies) · [Full rankings and methodology](https://robosignal.ai/llms-full.txt)
+[Download the 100-company CSV](./global-robotics-landscape-2027-01.csv) · [Browse the directory](https://robosignal.ai/robotics-companies) · [Full rankings and methodology](https://robosignal.ai/llms-full.txt)
 
 The CSV lists company names, domains, country codes, categories and related directories. It contains no email addresses or personal contacts. The sample is curated. All rankings below use the full index.
 
-![Company domains by category and market, 31 December 2026](./assets/global-robotics-market-map-dec-2026.png)
+![Company domains by category and market, 1 January 2027](./assets/global-robotics-market-map-jan-2027.png)
 
 ## Companies by category
 
@@ -15,26 +15,26 @@ Each domain counts once, under its primary category. These figures describe Robo
 | Rank | Category | Domains |
 | ---: | --- | ---: |
 | 1 | Industrial Automation, Controls & Tooling | 8,892 |
-| 2 | Core Components, Actuators & Sensors | 4,161 |
+| 2 | Core Components, Actuators & Sensors | 4,165 |
 | 3 | Robotics Engineering & Integration | 2,080 |
-| 4 | Industrial & Collaborative Robots | 994 |
-| 5 | Field, Special, Agricultural & Aerial Robots | 746 |
+| 4 | Industrial & Collaborative Robots | 999 |
+| 5 | Field, Special, Agricultural & Aerial Robots | 749 |
 | 6 | Warehouse, AMR & Intralogistics | 604 |
-| 7 | Robot Learning, Simulation & Autonomy Software | 279 |
-| 8 | Humanoids & Mobile Manipulators | 269 |
-| 9 | Service, Consumer & Home Robots | 229 |
-| 10 | Medical, Surgical & Rehab Robots | 198 |
-| 11 | Autonomous Vehicles & Mobility | 136 |
-| 12 | Robotics Research Lab | 60 |
+| 7 | Robot Learning, Simulation & Autonomy Software | 284 |
+| 8 | Humanoids & Mobile Manipulators | 275 |
+| 9 | Service, Consumer & Home Robots | 236 |
+| 10 | Medical, Surgical & Rehab Robots | 201 |
+| 11 | Autonomous Vehicles & Mobility | 138 |
+| 12 | Robotics Research Lab | 61 |
 
 ## Top 12 markets
 
-[United States](https://robosignal.ai/us-robotics-companies) and [China](https://robosignal.ai/china-robotics-companies) together account for 42.5% of all domains. The [Europe directory](https://robosignal.ai/europe-robotics-companies) covers 6,051 domains across multiple markets. The ranking excludes 91 domains without a country code.
+[United States](https://robosignal.ai/us-robotics-companies) and [China](https://robosignal.ai/china-robotics-companies) together account for 42.6% of all domains. The [Europe directory](https://robosignal.ai/europe-robotics-companies) covers 6,051 domains across multiple markets. The ranking excludes 91 domains without a country code.
 
 | Rank | Market | Domains |
 | ---: | --- | ---: |
-| 1 | United States (US) | 5,625 |
-| 2 | China (CN) | 2,304 |
+| 1 | United States (US) | 5,627 |
+| 2 | China (CN) | 2,333 |
 | 3 | Germany (DE) | 1,030 |
 | 4 | Italy (IT) | 961 |
 | 5 | Brazil (BR) | 748 |
@@ -46,19 +46,19 @@ Each domain counts once, under its primary category. These figures describe Robo
 | 11 | Australia (AU) | 322 |
 | 12 | France (FR) | 319 |
 
-![US state rankings, startup coverage and humanoid companies, 31 December 2026](./assets/startups-and-us-hubs-dec-2026.png)
+![US state rankings, startup coverage and humanoid companies, 1 January 2027](./assets/startups-and-us-hubs-jan-2027.png)
 
 ## Top 10 US states
 
-The [US density report](https://robosignal.ai/us-robotics-report) assigns 5,100 of 5,625 US domains to a state or D.C. Shares use only those mapped domains. The last column counts contacts tagged as decision makers.
+The [US density report](https://robosignal.ai/us-robotics-report) assigns 5,102 of 5,627 US domains to a state or D.C. Shares use only those mapped domains. The last column counts contacts tagged as decision makers.
 
 | Rank | State | Domains | Share | Decision makers |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | California | 930 | 18.2% | 1,241 |
+| 1 | California | 931 | 18.2% | 1,242 |
 | 2 | Texas | 374 | 7.3% | 474 |
 | 3 | Michigan | 359 | 7.0% | 435 |
 | 4 | Ohio | 331 | 6.5% | 503 |
-| 5 | Pennsylvania | 250 | 4.9% | 300 |
+| 5 | Pennsylvania | 251 | 4.9% | 300 |
 | 6 | Illinois | 224 | 4.4% | 316 |
 | 7 | Massachusetts | 222 | 4.4% | 352 |
 | 8 | New York | 193 | 3.8% | 330 |
@@ -67,9 +67,9 @@ The [US density report](https://robosignal.ai/us-robotics-report) assigns 5,100 
 
 ## Specialist directories
 
-The [startup directory](https://robosignal.ai/robotics-startups) lists 956 companies, including 564 founded since 2020 and 443 in the US. These groups overlap.
+The [startup directory](https://robosignal.ai/robotics-startups) lists 1,024 companies, including 624 founded since 2020 and 445 in the US. These groups overlap.
 
-The [humanoid directory](https://robosignal.ai/humanoid-robot-companies) profiles 128 companies working on humanoids, mobile manipulators, dexterous hands and embodied AI. Its selection criteria differ from the broader category of 269 domains.
+The [humanoid directory](https://robosignal.ai/humanoid-robot-companies) profiles 128 companies working on humanoids, mobile manipulators, dexterous hands and embodied AI. Its selection criteria differ from the broader category of 275 domains.
 
 | Rank | Humanoid directory by region | Companies |
 | ---: | --- | ---: |
@@ -80,8 +80,8 @@ The [humanoid directory](https://robosignal.ai/humanoid-robot-companies) profile
 
 ## Contact data
 
-The separate RoboSignal database includes 129,827 work emails, with 13,096 tagged as decision makers. Email status varies and delivery is not guaranteed. [Free sample](https://robosignal.ai/#sample) · [Pricing](https://robosignal.ai/#pricing)
+The separate RoboSignal database includes 129,892 work emails, with 13,099 tagged as decision makers. Email status varies and delivery is not guaranteed. [Free sample](https://robosignal.ai/#sample) · [Pricing](https://robosignal.ai/#pricing)
 
 ## Citation and reuse
 
-[RoboSignal](https://robosignal.ai/), *Open Robotics & Physical AI Index*, 31 December 2026. The tables, charts and open company sample are available under [CC BY 4.0](./LICENSE). Credit RoboSignal and indicate any changes.
+[RoboSignal](https://robosignal.ai/), *Open Robotics & Physical AI Index*, 1 January 2027. The tables, charts and open company sample are available under [CC BY 4.0](./LICENSE). Credit RoboSignal and indicate any changes.
