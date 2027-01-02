@@ -67,7 +67,7 @@ The [US density report](https://robosignal.ai/us-robotics-report) assigns 5,222 
 
 ## Specialist directories
 
-The [startup directory](https://robosignal.ai/robotics-startups) lists 1,696 companies, including 781 founded since 2020 and 450 in the US. These groups overlap.
+The [startup directory](https://robosignal.ai/robotics-startups) lists 1,697 companies, including 782 founded since 2020 and 450 in the US. These groups overlap.
 
 The [humanoid directory](https://robosignal.ai/humanoid-robot-companies) profiles 126 companies working on humanoids, mobile manipulators, dexterous hands and embodied AI. Its selection criteria differ from the broader category of 352 domains.
 
@@ -80,7 +80,7 @@ The [humanoid directory](https://robosignal.ai/humanoid-robot-companies) profile
 
 ## Contact data
 
-The separate RoboSignal database includes 179,611 work emails, with 13,230 tagged as decision makers. Email status varies and delivery is not guaranteed. [Free sample](https://robosignal.ai/#sample) · [Pricing](https://robosignal.ai/#pricing)
+The separate RoboSignal database includes 179,655 work emails, with 13,230 tagged as decision makers. Email status varies and delivery is not guaranteed. [Free sample](https://robosignal.ai/#sample) · [Pricing](https://robosignal.ai/#pricing)
 
 ## Citation and reuse
 
